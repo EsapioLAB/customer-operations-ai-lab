@@ -1,0 +1,32 @@
+{
+  "articles": [
+    {
+      "id": "password-reset",
+      "title": "Resetting a password",
+      "intent": "account_access",
+      "keywords": ["password", "reset", "login", "sign in"],
+      "answer": "To reset your password, select 'Forgot password' on the sign-in screen and follow the email instructions."
+    },
+    {
+      "id": "billing-invoice",
+      "title": "Finding an invoice",
+      "intent": "billing",
+      "keywords": ["invoice", "receipt", "billing", "charge"],
+      "answer": "You can find invoices in the Billing section of your workspace under Billing History."
+    },
+    {
+      "id": "video-download",
+      "title": "Video download troubleshooting",
+      "intent": "technical_issue",
+      "keywords": ["download", "video", "export", "cannot download"],
+      "answer": "If a video cannot be downloaded, first check whether interactive elements are enabled. Disable interactivity and try the download again."
+    },
+    {
+      "id": "human-agent",
+      "title": "Requesting human support",
+      "intent": "escalation",
+      "keywords": ["human", "agent", "representative", "person"],
+      "answer": "I can collect the details of your issue and prepare them for a human support agent."
+    }
+  ]
+}
